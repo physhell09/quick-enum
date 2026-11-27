@@ -64,7 +64,7 @@ else
     echo -e "\n--- $type ---" | tee -a "$REPORT"
     dig +short "$TARGET" "$type" 2>/dev/null | tee -a "$REPORT"
   done
-done
+fi
 
 # --- 5. Обратный DNS для IP ---
 if [[ "$TARGET" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
